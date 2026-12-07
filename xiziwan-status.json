@@ -1,39 +1,39 @@
 {
   "location": "西子灣",
-  "lastFetchedAt": "2026-12-07T05:23:38.326594+08:00",
+  "lastFetchedAt": "2026-12-07T10:42:29.761308+08:00",
   "tide": {
-    "height": 5,
-    "level": "漲潮",
+    "height": 19,
+    "level": "退潮",
     "tideRange": "中",
-    "observedAt": "2026-12-07T04:00:00+08:00",
+    "observedAt": "2026-12-07T10:00:00+08:00",
     "source": "C4P01 / F-A0021-001"
   },
   "wave": {
-    "height": 0.8,
-    "period": 4.5,
-    "direction": 180.0,
-    "observedAt": "2026-12-07T04:00:00+08:00",
+    "height": 1.0,
+    "period": 4.4,
+    "direction": 168.0,
+    "observedAt": "2026-12-07T10:00:00+08:00",
     "source": "COMC08"
   },
   "wind": {
-    "speed": 5.4,
+    "speed": 4.8,
     "scale": 3,
-    "observedAt": "2026-12-07T04:00:00+08:00",
+    "observedAt": "2026-12-07T10:00:00+08:00",
     "source": "COMC08"
   },
   "seaTemperature": {
     "value": 27.4,
-    "observedAt": "2026-12-07T04:00:00+08:00",
+    "observedAt": "2026-12-07T10:00:00+08:00",
     "source": "C4P01"
   },
   "sun": {
     "sunrise": "06:26",
     "sunset": "17:14"
   },
-  "alertLevel": "red",
-  "isOpenNow": false,
-  "openness": "beforeOpen",
-  "minutesUntilSunset": 710,
-  "inTideAlternationWindow": false,
+  "alertLevel": "yellow",
+  "isOpenNow": true,
+  "openness": "open",
+  "minutesUntilSunset": 392,
+  "inTideAlternationWindow": true,
   "dataWarnings": []
 }
